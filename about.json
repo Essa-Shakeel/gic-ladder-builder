@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Splits an amount into 1 to 5 equal GIC rungs, one maturing each year",
+    "Rates for each term, editable, with compounding or annual payout",
+    "Maturity schedule with the value and interest for every rung",
+    "Blended rate and total interest over one full ladder cycle",
+    "Reinvestment simulation of maturing rungs at the 5-year rate"
+  ],
+  "how": "Each rung holds `total / rungs` and earns `P (1 + r)^k` at maturity when compounded, or `P (1 + r k)` when interest is paid out. The blended rate is the average of the rung rates. Maturing money is reinvested at the 5-year rate, compounded yearly, to the horizon.",
+  "topics": ["gic", "laddering", "fixed-income", "savings"]
+}

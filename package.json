@@ -1,0 +1,14 @@
+{
+  "name": "gic-ladder-builder",
+  "version": "1.0.0",
+  "description": "Build a 1-to-5 year GIC ladder and see maturities, blended rate and reinvestment.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/gic-ladder-builder/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
